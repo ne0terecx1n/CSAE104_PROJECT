@@ -23,7 +23,6 @@ body {
   color: var(--text);
 }
 
-/* Header, main column, notice cards, footer */
 header {
   background: var(--brand);
   color: var(--on-brand);
